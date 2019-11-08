@@ -18,9 +18,13 @@ index.htm is the only HTML file in project. It is the application entry point.
 2. template.js delivers template function to display list items, change button states, escape characters
 3. helpers.js deliver helper functions for DOM elements - querying, wrapping, delegating events
 ### Controller
-* Type
+* Type:
+
 Function constructor to generate an object instance of controller.
-* Parameters
+* Parameters:
+
 model object The model instance and 
 view object The view instance.
+
 * Methods:
+1. setView
