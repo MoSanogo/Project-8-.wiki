@@ -91,4 +91,4 @@ The name of a database or collection to be used  and callbacks.
 4. remove:Removes an item from the Store based on its ID.
 5. drop :Drop a given database or collection from the client side storage.
 ### Helpers
-Provides a bunch of utilities to work with DOM elements such selecting an HTML element ,dispatching an event ,
+Provides a bunch of utilities to work with DOM elements such selecting an HTML element , dispatching an event,etc.
