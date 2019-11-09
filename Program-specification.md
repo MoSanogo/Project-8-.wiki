@@ -25,8 +25,7 @@ Function constructor to generate an object instance of controller.
  An instance of model object and an instance of view object.
 
 * Methods:
-1. setView :Loads and initialises the view.
-  
+1. setView :Loads and initialises the view. 
 2. showAll:GetS all items and display them in the todo-list.
 3. showActive:Renders all active tasks which are not yet finished.
 4. showCompleted:Displays all completed tasks which are finished.
@@ -38,3 +37,20 @@ Function constructor to generate an object instance of controller.
 10. _updateCount:Updates the elements on the page, which change with each completed todo.
 11. _filter: Re-filters the todo items, based on the active route.
 12. _updateFilterState:Simply updates the filter nav's selected states.
+13. editItem:Triggers the item editing mode.
+14. editItemSave :Finishes the item editing mode successfully.
+15. editItemCancel :Cancels the item editing mode.
+
+### Model:
+* Type:
+
+Function constructor to create an instance of Model and to hook up the storage.
+* Parameters:
+An {object} storage which is a reference to the client side storage class.
+* Methods:
+1. create : Creates a new todo model.
+2. read :Fetches todo data from storage.
+3. update:Updates todo data in the storage on the client side storage.
+4. remove:Removes a todo model from storage.
+5. removeAll:Removes all data from storage.
+6. getCount:Gets a count of all todos.
