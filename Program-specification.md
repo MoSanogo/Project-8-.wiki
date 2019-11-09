@@ -22,9 +22,16 @@ index.htm is the only HTML file in project. It is the application entry point.
 
 Function constructor to generate an object instance of controller.
 * Parameters:
-
-model object The model instance and 
-view object The view instance.
+ An instance of model object and an instance of view object.
 
 * Methods:
-1. setView
+1. setView :Loads and initialises the view.
+  
+2. showAll:GetS all items and display them in the todo-list.
+3. showActive:Renders all active tasks which are not yet finished.
+4. showCompleted:Displays all completed tasks which are finished.
+5. addItem: Adds an item to the todoes list.
+6. removeItem:Removes item from the todoes list (clearing it up from the DOM and storage).
+7. removeCompletedItems:Removes all completed items  the todoes list (clearing them up from the DOM and storage).
+8.toggleComplete:Provides features to mark a todo list item completed when it has been completed.
+9.toggleAll: Toggles all checkboxes' on/off state and completeness of models.
