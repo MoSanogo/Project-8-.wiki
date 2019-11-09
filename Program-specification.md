@@ -90,3 +90,5 @@ The name of a database or collection to be used  and callbacks.
 3. save:Saves the given data to the database or collection.
 4. remove:Removes an item from the Store based on its ID.
 5. drop :Drop a given database or collection from the client side storage.
+### Helpers
+Provides a bunch of utilities to work with DOM elements such selecting an HTML element ,dispatching an event ,
