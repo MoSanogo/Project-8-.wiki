@@ -59,10 +59,28 @@ An {object} storage which is a reference to the client side storage class.
 * Type:
 
 Function constructor to create an instance of view which abstracts away the browser's DOM completely.
-	 
+* Parameters:
+ An instance of the Function Template constructor.	 
 * Methods:
   It has two simple entry points:
 	
 	 *   - bind(eventName, handler) :Takes a todo application event and registers the handler
 	 *   - render(command, parameterObject)
 	 *   - Renders the given command with the options
+### Template
+* Type:
+
+Function constructor to create an instance of Template and to set up defaults for all the Template methods such as a default template.
+* Parameters: None.
+* Methods:
+1.show:Creates an <li> HTML string and returns it for placement in the app.
+2. itemCounter :Displays a counter of how many to dos are left to complete.
+3. clearCompletedButton :Updates the text within the "Clear completed" button.
+###Store
+ * Type:
+
+Function constructor to create an instance of client side storage object.
+* Parameters: 
+The name of a database to be used  and callbacks.
+
+* Methods:
