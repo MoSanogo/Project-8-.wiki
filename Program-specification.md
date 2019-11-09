@@ -33,5 +33,5 @@ Function constructor to generate an object instance of controller.
 5. addItem: Adds an item to the todoes list.
 6. removeItem:Removes item from the todoes list (clearing it up from the DOM and storage).
 7. removeCompletedItems:Removes all completed items  the todoes list (clearing them up from the DOM and storage).
-8.toggleComplete:Provides features to mark a todo list item completed when it has been completed.
-9.toggleAll: Toggles all checkboxes' on/off state and completeness of models.
+8. toggleComplete:Provides features to mark a todo list item completed when it has been completed.
+9. toggleAll: Toggles all checkboxes' on/off state and completeness of models.
