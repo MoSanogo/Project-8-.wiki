@@ -76,11 +76,17 @@ Function constructor to create an instance of Template and to set up defaults fo
 1.show:Creates an <li> HTML string and returns it for placement in the app.
 2. itemCounter :Displays a counter of how many to dos are left to complete.
 3. clearCompletedButton :Updates the text within the "Clear completed" button.
-###Store
+
+### Store
  * Type:
 
 Function constructor to create an instance of client side storage object.
 * Parameters: 
-The name of a database to be used  and callbacks.
+The name of a database or collection to be used  and callbacks.
 
 * Methods:
+1. find :Finds items based on a query given as a JS object.
+2. findAll:Retrieves all data from the collection(database).
+3. save:Saves the given data to the database or collection.
+4. remove:Removes an item from the Store based on its ID.
+5. drop :Drop a given database or collection from the client side storage.
