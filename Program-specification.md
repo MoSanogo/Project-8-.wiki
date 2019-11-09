@@ -35,3 +35,6 @@ Function constructor to generate an object instance of controller.
 7. removeCompletedItems:Removes all completed items  the todoes list (clearing them up from the DOM and storage).
 8. toggleComplete:Provides features to mark a todo list item completed when it has been completed.
 9. toggleAll: Toggles all checkboxes' on/off state and completeness of models.
+10. _updateCount:Updates the elements on the page, which change with each completed todo.
+11. _filter: Re-filters the todo items, based on the active route.
+12. _updateFilterState:Simply updates the filter nav's selected states.
