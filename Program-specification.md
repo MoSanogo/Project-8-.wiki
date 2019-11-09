@@ -54,3 +54,15 @@ An {object} storage which is a reference to the client side storage class.
 4. remove:Removes a todo model from storage.
 5. removeAll:Removes all data from storage.
 6. getCount:Gets a count of all todos.
+### View 
+
+* Type:
+
+Function constructor to create an instance of view which abstracts away the browser's DOM completely.
+	 
+* Methods:
+  It has two simple entry points:
+	
+	 *   - bind(eventName, handler) :Takes a todo application event and registers the handler
+	 *   - render(command, parameterObject)
+	 *   - Renders the given command with the options
