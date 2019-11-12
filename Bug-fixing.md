@@ -17,4 +17,4 @@ Found
 
 replaced with    
 '
-` var newId = Date.now()`
+`var newId = Date.now()`
