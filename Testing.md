@@ -36,4 +36,5 @@ In the context of the current application ,the testing is about automatic Jasmin
 * should update the view
 * should add a new todo to the model
 * should remove an entry from the model.
+
 Please ,refers to the testing files ControllerSpec.js and SpecRunner.html to find out more.
