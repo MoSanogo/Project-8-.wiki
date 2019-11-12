@@ -25,4 +25,14 @@ Unit testing helps simplify the debugging process. If a test fails, then only th
 Writing the test first requires thinking through the application design and what it must accomplish before write any code. Which ensures better designs.
 ### Reduces Costs
 Since the bugs are found early, unit testing helps reduce the cost of bug fixes. 
-In the context of the current application ,the testing is about:
+
+In the context of the current application ,the testing is about automatic Jasmine testing requiring writing additional test to already written ones:
+* should show entries on start-up
+* should show active entries
+* should show completed entries
+* should show the content block when todos exists
+* should highlight "All" filter by default
+* should toggle all todos to completed
+* should update the view
+* should add a new todo to the model
+* should remove an entry from the model
