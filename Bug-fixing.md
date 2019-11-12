@@ -17,6 +17,4 @@ Found
 
 replaced with    
 
-`for (var i = 0; i < 6; i++) {
-     		newId += charset.charAt(Math.floor(Math.random() * charset.length)) +"${Date.now()}";
-		}`
+` var newId = `${Date.now()}``
