@@ -4,7 +4,7 @@ Following list presents bugs and the way they were corrected:
 Found 
 `Controller.prototype.adddItem`
 
-replaced with   
+Replaced with   
 
 `Controller.prototype.addItem`
 * in store.js:
@@ -15,6 +15,6 @@ Found
     newId += charset.charAt(Math.floor(Math.random() * charset.length));
   }`
 
-replaced with    
-'
+Replaced with    
+
 `var newId = Date.now()`
