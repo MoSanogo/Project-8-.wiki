@@ -24,7 +24,7 @@ The range time of recording:0~45.04 s
 
 ### B_Performance
 
-According the Lighthouse Audits ,the performance of the competitor's site is 79 based on the Audits Runtime Settings mentioned above.
+According the Lighthouse Audits ,the performance of the competitor's site is **79** based on the Audits Runtime Settings mentioned above.
 
 **B_1 Metrics**
 
