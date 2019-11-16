@@ -10,7 +10,7 @@ In this section we discuss about our todo app audits.
 * CPU/Memory Power:620
 
 ### Audits Results
-### A-Summary
+### A_Summary
 
 The range time of recording:26ms~346ms
 * Page Loading time (milliseconds): 43ms
@@ -22,11 +22,11 @@ The range time of recording:26ms~346ms
 * Total:319 ms.
 (summary pic and overview pic)
 
-### B-Performance
+### B_Performance
 
 According the Lighthouse Audits ,the performance of the todo app is 99 based on the Audits Runtime Settings mentioned above.
 
-**B-1 Metrics**
+**B_1 Metrics**
 
 * First Contentful Paint: 1.7s
 * Speed Index: 1.7s
@@ -35,24 +35,53 @@ According the Lighthouse Audits ,the performance of the todo app is 99 based on 
 * First CPU Idle: 1.7s
 * Max Potential First Input Dela: 70ms.
 
-**B-2 Opportunity**
+**B_2 Opportunity**
 
-Eliminate render-blocking resources
+* Eliminate render-blocking resources
 Resources are blocking the first paint of the page. 
 
 Consider delivering critical JS/CSS inline and deferring all non-critical JS/styles.
 
-### C-Accessibility 
+### C_Accessibility 
 
-  **C-1 Accessibility score : 60**
+  **C_1 Accessibility score : 60**
 
-Names and labels are opportunities to improve the semantics of the controls in the application. This may enhance the experience for users of assistive technology, like a screen reader.
+   **C_2 Opportunity**
+* Names and labels are opportunities to improve the semantics of the controls in the application.
 
-   **C-2 Opportunity**
-
+ This may enhance the experience for users of assistive technology, like a screen reader.
 Form elements do not have associated labels.
 
 Labels ensure that form controls are announced properly by assistive technologies, like screen readers.
 
 Failing Elements:
 `input.new-todo`
+### D_Best Practices
+
+  **D_1 Best Practices score : 86**
+
+  **D_2 Opportunity**
+
+* This app does not use HTTP/2 for all of its resources 12 requests not served via HTTP/2 instead it is using HTTP/1.1.
+
+**NB**: HTTP/2 offers many benefits over HTTP/1.1, including binary headers, multiplexing, and server push.
+
+### E_SEO
+
+  **E_1 SEO : 60**
+
+  **E_2 Opportunity**
+
+* The app does not have a <meta name="viewport"> tag with width or initial-scale.
+
+We should add a viewport meta tag to optimize the app for mobile screens.
+
+* The app doesn't use legible font sizes.
+
+Font sizes less than 12px are too small to be legible and require mobile visitors to “pinch to zoom” in order to read. 
+
+The font sizes should be >60% of page text ≥12px.
+
+* The does not have a meta description.
+
+So Meta descriptions may be included in search results to concisely summarize page content.
