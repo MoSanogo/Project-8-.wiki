@@ -24,7 +24,7 @@ The range time of recording:26 ms ~ 346 ms.
 
 ### B_Performance
 
-According the Lighthouse Audits ,the performance of the todo app is 99 based on the Audits Runtime Settings mentioned above.
+According the Lighthouse Audits ,the performance of the todo app is **99** based on the Audits Runtime Settings mentioned above.
 
 **B_1 Metrics**
 
