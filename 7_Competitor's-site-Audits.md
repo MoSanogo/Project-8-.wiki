@@ -48,13 +48,13 @@ According the Lighthouse Audits ,the performance of the competitor's site is **7
 
 * [id] attributes on the page are not unique.
 
-* <frame> or <iframe> elements do not have a title.
+* `<frame> or <iframe>` elements do not have a title.
 
 * Image elements do not have [alt] attributes.
 
 * Form elements do not have associated labels.
 
-* <html> element does not have a [lang] attribute.
+* `<html>` element does not have a [lang] attribute.
 
 
 
