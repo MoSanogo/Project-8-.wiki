@@ -19,7 +19,7 @@ The range time of recording:0~45.04 s
 * Painting: 823 ms
 * System : 2028 ms
 * Idle: 38029 ms.
-* Total:319 ms.
+* Total:45040 ms.
 (summary pic and overview pic)
 
 ### B_Performance
