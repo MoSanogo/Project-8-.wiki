@@ -1,7 +1,7 @@
 In this section we discuss about our todo app audits.
 ### Audits Runtime Settings
 
-* URL: http://127.0.0.1:5500/todo-list-app/index.html.
+* URL: http://localhost/todo-list-app/index.html.
 * Device: Emulated Nexus 5X.
 * Network throttling: 150 ms TCP RTT, 1,638.4 Kbps throughput (Simulated).
 * CPU throttling: 4x slowdown (Simulated).
