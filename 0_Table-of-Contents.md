@@ -5,5 +5,5 @@
 * [Testing](https://github.com/MoSanogo/Project-8-/wiki/5_Testing)
 * [Todo-App-Audit](https://github.com/MoSanogo/Project-8-/wiki/6_-Todo-App-Audit)
 * [Competitor's-site-Audits](https://github.com/MoSanogo/Project-8-/wiki/7_Competitor's-site-Audits)
-* Competitor comparison
+* [Todo-App-and-Competitor's-comparison](https://github.com/MoSanogo/Project-8-/wiki/8_Todo-App-and-Competitor's-comparison)
 * Conclusions
