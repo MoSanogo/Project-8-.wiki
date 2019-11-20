@@ -2,7 +2,7 @@
 * [Introduction](https://github.com/MoSanogo/Project-8-/wiki/2_Introduction)
 * [Program specification](https://github.com/MoSanogo/Project-8-/wiki/3_Program-specification) 
 * [Bug fixing](https://github.com/MoSanogo/Project-8-/wiki/4_Bug-fixing)
-* Testing results
+* [Testing](https://github.com/MoSanogo/Project-8-/wiki/5_Testing)
 
 * Audit
 * Competitor audit
