@@ -8,7 +8,8 @@ In this section we discuss about our todo app audits.
 * User agent (host):Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/78.0.3904.97 Safari/537.36.
 * User agent (network): Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3694.0 Mobile Safari/537.36 Chrome-Lighthouse.
 * CPU/Memory Power:620
-NB:The todo is running on the localhost which means the performance is better than when it is hosted .
+
+**NB:The todo is running on the localhost which means the performance is better than when it is hosted .**
 ### Audits Results
 ### A_Summary
 
