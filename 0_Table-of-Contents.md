@@ -1,7 +1,7 @@
 * [Home](https://github.com/MoSanogo/Project-8-/wiki/1_Home)
 * [Introduction](https://github.com/MoSanogo/Project-8-/wiki/2_Introduction)
 * [Program specification](https://github.com/MoSanogo/Project-8-/wiki/3_Program-specification) 
-* Bug fixing
+* [Bug fixing](https://github.com/MoSanogo/Project-8-/wiki/4_Bug-fixing)
 * Testing results
 
 * Audit
