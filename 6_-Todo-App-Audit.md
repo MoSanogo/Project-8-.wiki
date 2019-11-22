@@ -13,13 +13,6 @@ In this section we discuss about our todo app audits.
 
 
 
-
-
-
-
-
-
-
 ![audits_runtime_settings_pic](https://github.com/MoSanogo/Project-8-/blob/master/images/audits_runtime_settings.png)
 
 
@@ -45,7 +38,7 @@ The range time of recording:26 ms ~ 346 ms.
 
 ![summary](https://github.com/MoSanogo/Project-8-/blob/master/images/summary.png)
 
-[summary](https://github.com/MoSanogo/Project-8-/blob/master/images/summary.png)
+[Summary](https://github.com/MoSanogo/Project-8-/blob/master/images/summary.png)
 
 ### B_Performance
 
@@ -70,11 +63,11 @@ Consider delivering critical JS/CSS inline and deferring all non-critical JS/sty
 
 ![performance_0](https://github.com/MoSanogo/Project-8-/blob/master/images/performance_0.png)
 
-[performance_0](https://github.com/MoSanogo/Project-8-/blob/master/images/performance_0.png)
+[Performance_0](https://github.com/MoSanogo/Project-8-/blob/master/images/performance_0.png)
 
 ![performance_1](https://github.com/MoSanogo/Project-8-/blob/master/images/performance_1.png)
 
-[performance_1](https://github.com/MoSanogo/Project-8-/blob/master/images/performance_1.png)
+[Performance_1](https://github.com/MoSanogo/Project-8-/blob/master/images/performance_1.png)
 
 
 ### C_Accessibility 
@@ -94,7 +87,7 @@ Failing Elements:
 
 ![accessibility](https://github.com/MoSanogo/Project-8-/blob/master/images/accessbility.png)
 
-[accessibility](https://github.com/MoSanogo/Project-8-/blob/master/images/accessbility.png)
+[Accessibility](https://github.com/MoSanogo/Project-8-/blob/master/images/accessbility.png)
 
 
 ### D_Best Practices
@@ -109,7 +102,7 @@ Failing Elements:
 
 ![best_practices](https://github.com/MoSanogo/Project-8-/blob/master/images/best_practices.png)
 
-[best_practices](https://github.com/MoSanogo/Project-8-/blob/master/images/best_practices.png)
+[Best_practices](https://github.com/MoSanogo/Project-8-/blob/master/images/best_practices.png)
 
 
 ### E_SEO
@@ -134,4 +127,4 @@ So Meta descriptions may be included in search results to concisely summarize pa
 
 ![seo](https://github.com/MoSanogo/Project-8-/blob/master/images/seo.png)
 
-[seo](https://github.com/MoSanogo/Project-8-/blob/master/images/seo.png)
+[Seo](https://github.com/MoSanogo/Project-8-/blob/master/images/seo.png)
