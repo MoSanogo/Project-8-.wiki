@@ -23,35 +23,7 @@ In this section we discuss about our todo app audits.
 ![audits_runtime_settings_pic](https://github.com/MoSanogo/Project-8-/blob/master/images/audits_runtime_settings.png)
 
 
-
-
-
-
-
 [Runtime_Settings_pic](https://github.com/MoSanogo/Project-8-/blob/master/images/audits_runtime_settings.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 ### Audits Results
@@ -65,8 +37,10 @@ The range time of recording:26 ms ~ 346 ms.
 * System : 95 ms.
 * Idle: 46 ms.
 * Total:319 ms.
-(summary pic and overview pic)
 
+![summary](https://github.com/MoSanogo/Project-8-/blob/master/images/summary.png)
+
+[summary](https://github.com/MoSanogo/Project-8-/blob/master/images/summary.png)
 ### B_Performance
 
 According the Lighthouse Audits ,the performance of the todo app is **99** based on the Audits Runtime Settings mentioned above.
