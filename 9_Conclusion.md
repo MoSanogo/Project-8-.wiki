@@ -6,3 +6,4 @@ I would strongly recommend :
 * Rewriting the `View.prototype.bind` at line 176 and `View.prototype.render` at line 96 in the view.js using the** switch statement** :the syntaces are very messy .
 *Using a proper database as such MongoDb instead of using client side storage which is not a great place to store personal data .
 * Adding features which allows the user have a list of todo lists and different categories of todoes list.
+* Adding sorting features such filtering by priority ,by the most recent ,etc.
