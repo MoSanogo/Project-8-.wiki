@@ -9,18 +9,28 @@ In this section we discuss about competitor's site Audits.
 * User agent (network): Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3694.0 Mobile Safari/537.36 Chrome-Lighthouse.
 * CPU/Memory Power: 678.
 
+![competior's_site_audits_runtime_setting](https://github.com/MoSanogo/Project-8-/blob/master/images/competior's_site_audits_runtime_setting.png)
+
+[Competitor's Site Audits Runtime Settings](https://github.com/MoSanogo/Project-8-/blob/master/images/competior's_site_audits_runtime_setting.png)
+
 ### Audits Results
 ### A_Summary
 
 The range time of recording:0~45.04 s
-* Page Loading time (milliseconds): 100 ms.
-* Scripting time(milliseconds): 3767 ms.
-* Rendering time(milliseconds): 292 ms.
-* Painting: 823 ms.
-* System : 2028 ms.
-* Idle: 38029 ms.
-* Total:45040 ms.
-(summary pic and overview pic)
+* Page Loading time (milliseconds): 128 ms.
+* Scripting time(milliseconds): 4354 ms.
+* Rendering time(milliseconds): 295 ms.
+* Painting: 893 ms.
+* System : 2399 ms.
+* Idle: 36972  ms.
+* Total:45041 ms.
+
+![competitor's_site_audits_overview](https://github.com/MoSanogo/Project-8-/blob/master/images/competior's_site_audits_overview.png)
+
+[Competitor's Site Audits Overview](https://github.com/MoSanogo/Project-8-/blob/master/images/competior's_site_audits_overview.png)
+
+![competitor's_site_audits_summary.](https://github.com/MoSanogo/Project-8-/blob/master/images/competitor's_site_audits_summary.png)
+[ Competitor's Site Audits Summary](https://github.com/MoSanogo/Project-8-/blob/master/images/competitor's_site_audits_summary.png)
 
 ### B_Performance
 
@@ -39,6 +49,11 @@ According the Lighthouse Audits ,the performance of the competitor's site is **7
 
 * Preconnect to required origins. 
 
+![https://github.com/MoSanogo/Project-8-/blob/master/images/competior's_site_audits_performance_0.png](https://github.com/MoSanogo/Project-8-/blob/master/images/competior's_site_audits_performance_0.png)
+
+[Competitor's Site Audits Perfomance_0](https://github.com/MoSanogo/Project-8-/blob/master/images/competior's_site_audits_performance_0.png)
+
+
 ### C_Accessibility 
 
   **C_1 Accessibility score : 38**
@@ -56,7 +71,9 @@ According the Lighthouse Audits ,the performance of the competitor's site is **7
 
 * `<html>` element does not have a [lang] attribute.
 
+![competitor's_site_accessibility](https://github.com/MoSanogo/Project-8-/blob/master/images/competitor's_site_accessibility.png)
 
+[Competitor's Site Audits Accessibility](https://github.com/MoSanogo/Project-8-/blob/master/images/competitor's_site_accessibility.png)
 
 ### D_Best Practices.
 
@@ -75,6 +92,10 @@ All sites should be protected with HTTPS, even ones that don't handle sensitive 
 For users on slow connections, external scripts dynamically injected via `document.write()` can delay page load by tens of seconds.
 
 * It includes front-end JavaScript libraries with known security vulnerabilities such as jQuery@2.2.4(Vulnerability Count:2).
+
+![competior's_site_audits_best_practices.](https://github.com/MoSanogo/Project-8-/blob/master/images/competior's_site_audits_best_practices.png)
+
+[Competitor's Site Audits Best Practices](https://github.com/MoSanogo/Project-8-/blob/master/images/competior's_site_audits_best_practices.png)
 ### E_SEO
 
   **E_1 SEO : 64**
@@ -87,3 +108,7 @@ For users on slow connections, external scripts dynamically injected via `docume
 * Tap targets are not sized appropriately.
 * The does not have a meta description.
 * Image elements do not have [alt] attributes.
+
+![competior's_site_audits_seo](https://github.com/MoSanogo/Project-8-/blob/master/images/competior's_site_audits_seo.png)
+
+[Competitor's Site Audits Seo](https://github.com/MoSanogo/Project-8-/blob/master/images/competior's_site_audits_seo.png)
