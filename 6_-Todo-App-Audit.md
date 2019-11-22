@@ -23,7 +23,7 @@ In this section we discuss about our todo app audits.
 ![audits_runtime_settings_pic](https://github.com/MoSanogo/Project-8-/blob/master/images/audits_runtime_settings.png)
 
 
-[Runtime_Settings_pic](https://github.com/MoSanogo/Project-8-/blob/master/images/audits_runtime_settings.png)
+[Runtime Settings](https://github.com/MoSanogo/Project-8-/blob/master/images/audits_runtime_settings.png)
 
 
 ### Audits Results
