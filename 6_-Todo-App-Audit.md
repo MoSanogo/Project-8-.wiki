@@ -41,6 +41,11 @@ The range time of recording:26 ms ~ 346 ms.
 ![summary](https://github.com/MoSanogo/Project-8-/blob/master/images/summary.png)
 
 [summary](https://github.com/MoSanogo/Project-8-/blob/master/images/summary.png)
+
+![Overview](https://github.com/MoSanogo/Project-8-/blob/master/images/Overview.png)
+
+[Overview](https://github.com/MoSanogo/Project-8-/blob/master/images/Overview.png)
+
 ### B_Performance
 
 According the Lighthouse Audits ,the performance of the todo app is **99** based on the Audits Runtime Settings mentioned above.
@@ -61,6 +66,16 @@ Resources are blocking the first paint of the page.
 
 Consider delivering critical JS/CSS inline and deferring all non-critical JS/styles.
 
+
+![performance_0](https://github.com/MoSanogo/Project-8-/blob/master/images/performance_0.png)
+
+[performance_0](https://github.com/MoSanogo/Project-8-/blob/master/images/performance_0.png)
+
+![performance_1](https://github.com/MoSanogo/Project-8-/blob/master/images/performance_1.png)
+
+[performance_1](https://github.com/MoSanogo/Project-8-/blob/master/images/performance_1.png)
+
+
 ### C_Accessibility 
 
   **C_1 Accessibility score : 60**
@@ -75,6 +90,12 @@ Labels ensure that form controls are announced properly by assistive technologie
 
 Failing Elements:
 `input.new-todo`
+
+![accessibility](https://github.com/MoSanogo/Project-8-/blob/master/images/accessbility.png)
+
+[accessibility](https://github.com/MoSanogo/Project-8-/blob/master/images/accessbility.png)
+
+
 ### D_Best Practices
 
   **D_1 Best Practices score : 86**
@@ -84,6 +105,11 @@ Failing Elements:
 * This app does not use HTTP/2 for all of its resources 12 requests not served via HTTP/2 instead it is using HTTP/1.1.
 
 **NB**: HTTP/2 offers many benefits over HTTP/1.1, including binary headers, multiplexing, and server push.
+
+![best_practices](https://github.com/MoSanogo/Project-8-/blob/master/images/best_practices.png)
+
+[best_practices](https://github.com/MoSanogo/Project-8-/blob/master/images/best_practices.png)
+
 
 ### E_SEO
 
@@ -104,3 +130,7 @@ The font sizes should be >60% of page text ≥12px.
 * The does not have a meta description.
 
 So Meta descriptions may be included in search results to concisely summarize page content.
+
+![seo](https://github.com/MoSanogo/Project-8-/blob/master/images/seo.png)
+
+[seo](https://github.com/MoSanogo/Project-8-/blob/master/images/seo.png)
