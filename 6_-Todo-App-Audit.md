@@ -38,13 +38,14 @@ The range time of recording:26 ms ~ 346 ms.
 * Idle: 46 ms.
 * Total:319 ms.
 
-![summary](https://github.com/MoSanogo/Project-8-/blob/master/images/summary.png)
-
-[summary](https://github.com/MoSanogo/Project-8-/blob/master/images/summary.png)
-
 ![Overview](https://github.com/MoSanogo/Project-8-/blob/master/images/Overview.png)
 
 [Overview](https://github.com/MoSanogo/Project-8-/blob/master/images/Overview.png)
+
+
+![summary](https://github.com/MoSanogo/Project-8-/blob/master/images/summary.png)
+
+[summary](https://github.com/MoSanogo/Project-8-/blob/master/images/summary.png)
 
 ### B_Performance
 
