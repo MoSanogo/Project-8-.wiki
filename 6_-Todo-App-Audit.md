@@ -12,7 +12,47 @@ In this section we discuss about our todo app audits.
 **NB:The todo is running on the localhost which means the performance is better than when it is hosted .**
 
 
+
+
+
+
+
+
+
+
 ![audits_runtime_settings_pic](https://github.com/MoSanogo/Project-8-/blob/master/images/audits_runtime_settings.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Audits Results
 ### A_Summary
 
